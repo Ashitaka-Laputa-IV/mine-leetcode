@@ -1,0 +1,8 @@
+{
+    "leetcode.filePath": {
+        "default": {
+            "folder": "mine/${difficulty}/${id}.${titleSlug}",
+            "filename": "solution.${ext}"
+        }
+    }
+}
