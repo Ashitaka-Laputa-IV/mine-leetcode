@@ -1,0 +1,66 @@
+#
+# @lc app=leetcode.cn id=231 lang=python3
+#
+# [231] 2 的幂
+#
+# https://leetcode.cn/problems/power-of-two/description/
+#
+# algorithms
+# Easy (49.88%)
+# Likes:    810
+# Dislikes: 0
+# Total Accepted:    450.2K
+# Total Submissions: 902.6K
+# Testcase Example:  '1'
+#
+# 给你一个整数 n，请你判断该整数是否是 2 的幂次方。如果是，返回 true ；否则，返回 false 。
+# 
+# 如果存在一个整数 x 使得 n == 2^x ，则认为 n 是 2 的幂次方。
+# 
+# 
+# 
+# 示例 1：
+# 
+# 
+# 输入：n = 1
+# 输出：true
+# 解释：2^0 = 1
+# 
+# 
+# 示例 2：
+# 
+# 
+# 输入：n = 16
+# 输出：true
+# 解释：2^4 = 16
+# 
+# 
+# 示例 3：
+# 
+# 
+# 输入：n = 3
+# 输出：false
+# 
+# 
+# 
+# 
+# 提示：
+# 
+# 
+# -2^31 <= n <= 2^31 - 1
+# 
+# 
+# 
+# 
+# 进阶：你能够不使用循环/递归解决此问题吗？
+# 
+#
+
+# @lc code=start
+class Solution:
+    def isPowerOfTwo(self, n: int) -> bool:
+        # 2的幂只有一位为1, 但是n为负数怎么办, n为负数直接不是, 而n为分数不满足题意, 所以n只有非负整数
+        # 结论: n为非负整数, 所以n只要当且仅有一位1即为True, 反之False
+        return n != 0 and (n & (n - 1) == 0)
+# @lc code=end
+
