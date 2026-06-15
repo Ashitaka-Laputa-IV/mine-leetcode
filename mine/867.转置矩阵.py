@@ -52,14 +52,12 @@ from typing import List
 # @lc code=start
 class Solution:
     def transpose(self, matrix: List[List[int]]) -> List[List[int]]:
-        m = len(matrix)
-        n = len(matrix[0])
         ans = []
-        for j in range(n):
-            tmp = []
-            for i in range(m):
-                tmp.append(matrix[i][j])
-            ans.append(tmp)
+        for j in range(len(matrix[0])):
+            column = []
+            for i in range(len(matrix)):
+                column.append(matrix[i][j])
+            ans.append(column)
         return ans
 # @lc code=end
 

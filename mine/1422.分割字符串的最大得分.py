@@ -60,16 +60,16 @@ from collections import Counter
 # @lc code=start
 class Solution:
     def maxScore(self, s: str) -> int:
-        # l + r = s
-        l = 1 if s[0] == '0' else 0
-        r = Counter(s[1:])['1']
-        so = l + r
+        # total score = left score + right score
+        left = 1 if s[0] == '0' else 0
+        right = Counter(s[1:])['1']
+        total = left + right
         for i in range(1, len(s) - 1):
             if s[i] == '0':
-                l += 1
+                left += 1
             elif s[i] == '1':
-                r -= 1
-            so = max(so, l + r)
-        return so
+                right -= 1
+            total = max(total, left + right)
+        return total
 # @lc code=end
 

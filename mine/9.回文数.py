@@ -63,10 +63,10 @@
 # @lc code=start
 class Solution:
     def isPalindrome(self, x: int) -> bool:
-        s = str(x)
-        l, r = 0, len(s) - 1
+        string = str(x)
+        l, r = 0, len(string) - 1
         while l <= r:
-            if s[l] != s[r]:
+            if string[l] != string[r]:
                 return False
             l += 1
             r -= 1
